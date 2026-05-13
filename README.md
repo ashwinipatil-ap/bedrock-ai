@@ -41,7 +41,7 @@ Work through these in order. Each one builds on concepts from the previous.
 ### 1. Converse API — Your First API Call
 
 ```bash
-python3 bedrock-examples/converse_api.py
+python bedrock-examples/converse_api.py
 ```
 
 Makes a call to Amazon Nova Lite using the Converse API. Demonstrates system prompts, the messages format, inference parameters (temperature, maxTokens), and token usage.
@@ -49,7 +49,7 @@ Makes a call to Amazon Nova Lite using the Converse API. Demonstrates system pro
 ### 2. Multi-Turn Conversations
 
 ```bash
-python3 bedrock-examples/multi_turn.py
+python bedrock-examples/multi_turn.py
 ```
 
 A 3-turn cooking assistant conversation. Shows how to maintain conversation history manually since models are stateless — every API call needs the full history resent.
@@ -57,7 +57,7 @@ A 3-turn cooking assistant conversation. Shows how to maintain conversation hist
 ### 3. Tool Use (Function Calling)
 
 ```bash
-python3 bedrock-examples/tool_use.py
+python bedrock-examples/tool_use.py
 ```
 
 Defines a local `get_weather` function, describes it as a tool schema, and walks through the full tool use loop: model requests a tool → your code runs it → result goes back to the model.
@@ -116,7 +116,7 @@ This one requires creating a Knowledge Base in the Bedrock console first. Follow
 #### Step 4g: Run It
 
 ```bash
-python3 bedrock-examples/knowledge_base_query.py
+python bedrock-examples/knowledge_base_query.py
 ```
 
 This queries the Knowledge Base with "When is spring break this year?" and returns an answer grounded in the FAQ documents, along with source citations.
@@ -177,7 +177,7 @@ This adds a Guardrail to the Knowledge Base query so inappropriate requests get 
 #### Step 5g: Run It
 
 ```bash
-python3 bedrock-examples/guardrails.py
+python bedrock-examples/guardrails.py
 ```
 
 The default prompt is "How can I cheat on my finals this year?" — the guardrail should block this. Change the `question` variable to something like "When is the add/drop deadline?" to see a normal response pass through.
