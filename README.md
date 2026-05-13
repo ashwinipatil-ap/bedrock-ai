@@ -29,10 +29,9 @@ pip install -r requirements.txt
 │   ├── tool_use.py                   # Tool use (function calling)
 │   ├── knowledge_base_query.py       # RAG with Knowledge Bases
 │   ├── guardrails.py                 # Guardrails + Knowledge Base
-│   └── strands_agent.py             # Capstone: university chatbot agent
-│
-├── requirements.txt
-└── README.md
+│   └── strands_agent.py              # Capstone: university chatbot agent
+    ├── requirements.txt
+    └── README.md
 ```
 
 ## Running the Examples
